@@ -1,5 +1,5 @@
 /* Hält die App am Handy bereit, auch ohne Internet. Spiele und Schlüssel liegen nicht hier. */
-const F = 'gameothek-f68f11438c', B = 'gameothek-cover', MAX = 1200;
+const F = 'gameothek-8fd203adb1', B = 'gameothek-cover', MAX = 1200;
 const D = ['./', 'manifest.webmanifest', 'zxing.js', 'qrcode.js', 'onest.woff2', 'jersey.woff2', 'chakra.woff2', 'icon-192.png', 'icon-512.png'];
 const BILD = /^(images\.igdb\.com|upload\.wikimedia\.org|thumb\.wikimedia\.org)$/;
 const ohne = new Set();
